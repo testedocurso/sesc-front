@@ -62,7 +62,7 @@ const SignIn: React.FC = () => {
 
           <Button type="submit">Entrar</Button>
 
-          <a href="forgot">Esqueci minha senha</a>
+          <a href="forgot">Esqueci a minha senha</a>
         </Form>
 
         <a href="login">
